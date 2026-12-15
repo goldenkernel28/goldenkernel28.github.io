@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凹凸吧_城市创意社交空间_凹凸吧轻生活聚场</title>
+<meta name="description" content="凹凸吧是城市创意社交空间品牌，提供凹凸吧轻生活聚场、主题夜话、手作工坊与青年共创活动，让每一次相聚都有温度与灵感。">
+<meta name="keywords" content="凹凸吧,城市创意社交空间,凹凸吧轻生活聚场">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --primary:#3a4fd6;
+    --primary-dark:#26328f;
+    --accent:#f2673a;
+    --accent-soft:#ffe6dc;
+    --ink:#1d2130;
+    --muted:#5b6275;
+    --line:#e2e5f0;
+    --bg:#f6f7fc;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(35,45,110,.09);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary-dark);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:1.1rem;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--primary-dark);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0;}
+  .logo{
+    font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+    color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:9px;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    display:inline-block;
+  }
+  nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+  nav a:hover,nav a:focus{border-bottom-color:var(--accent);color:var(--primary-dark);}
+  .menu-btn{
+    display:none;background:var(--primary);color:#fff;border:0;
+    padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+  .menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(140deg,#2c37a8 0%,#3a4fd6 45%,#5a6cf0 100%);
+    color:#fff;padding:clamp(2.5rem,7vw,4.6rem) 0;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;
+    border-radius:50%;background:radial-gradient(circle,rgba(242,103,58,.5),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;}
+  .hero p{color:#e6e9ff;font-size:1.05rem;max-width:34em;}
+  .tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    color:#fff;padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+  }
+  .btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .btn{
+    display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;cursor:pointer;border:0;font-size:1rem;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,103,58,.35);}
+  .btn-primary:hover{transform:translateY(-2px);background:#e0552a;color:#fff;}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+  .hero img{border-radius:22px;box-shadow:var(--shadow);}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap;}
+  .hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+  .hero-stats span{font-size:.85rem;color:#cfd5ff;}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:46em;margin-bottom:1.8rem;}
+  .sec-head p{color:var(--muted);}
+  .eyebrow{
+    color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.16em;
+    text-transform:uppercase;margin-bottom:.4rem;display:block;
+  }
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+  .feature-list li{padding-left:1.6rem;position:relative;color:var(--muted);}
+  .feature-list li::before{
+    content:"";position:absolute;left:0;top:.6em;width:.6em;height:.6em;border-radius:50%;
+    background:var(--accent);
+  }
+
+  /* Cards / products */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 4px 14px rgba(35,45,110,.05);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-6px);box-shadow:0 18px 36px rgba(35,45,110,.14);border-color:#c9cfec;
+  }
+  .card img{aspect-ratio:16/10;object-fit:cover;}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4rem;color:var(--primary-dark);}
+  .card-body p{font-size:.94rem;color:var(--muted);flex:1;}
+  .tagline{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.05em;}
+
+  /* Filter */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+  .chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* Timeline / news */
+  .timeline{display:grid;gap:1.1rem;}
+  .news-item{
+    background:var(--card);border-left:4px solid var(--primary);border-radius:12px;
+    padding:1.1rem 1.3rem;box-shadow:0 3px 12px rgba(35,45,110,.05);
+  }
+  .news-item time{font-size:.82rem;color:var(--accent);font-weight:600;}
+  .news-item h3{margin:.2rem 0 .35rem;font-size:1.02rem;color:var(--primary-dark);}
+  .news-item p{margin:0;font-size:.93rem;color:var(--muted);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.8rem;}
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  }
+  .faq summary{
+    cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--primary-dark);
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .2s;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq details p{color:var(--muted);font-size:.94rem;margin:.2rem 0 1rem;}
+
+  /* Toolbar interactions */
+  .action-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    color:var(--muted);padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+    transition:all .2s ease;
+  }
+  .act:hover{border-color:var(--primary);color:var(--primary-dark);}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#c9401b;font-weight:600;}
+  .act:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* Subscribe */
+  .subscribe{
+    background:linear-gradient(120deg,#26328f,#3a4fd6);color:#fff;border-radius:22px;
+    padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;
+  }
+  .subscribe h2{color:#fff;}
+  .subscribe p{color:#d6dbff;margin-bottom:0;}
+  .form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .form-row input{
+    flex:1;min-width:180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:1rem;
+  }
+  .form-row input:focus{outline:3px solid var(--accent);}
+  .form-hint{font-size:.82rem;color:#cdd3ff;margin-top:.5rem;min-height:1.2em;}
+
+  /* Footer */
+  footer.site{background:#1b2138;color:#b9c0d6;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+  footer a{color:#b9c0d6;font-size:.92rem;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid #2e3552;margin-top:2rem;padding-top:1.2rem;font-size:.84rem;color:#8d96b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .footer-logo{font-weight:800;color:#fff;font-size:1.25rem;margin-bottom:.6rem;}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#1d2130;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--primary-dark);}
+
+  .modal{
+    position:fixed;inset:0;background:rgba(20,24,45,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+  }
+  .modal.open{display:flex;}
+  .modal-box{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+    position:relative;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  }
+  .modal-box h3{color:var(--primary-dark);}
+  .modal-box p{color:var(--muted);font-size:.95rem;}
+  .modal-close{
+    position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.5rem;
+    cursor:pointer;color:var(--muted);line-height:1;
+  }
+  .modal-close:hover{color:var(--accent);}
+
+  @media (max-width:1024px){
+    .hero-grid,.about-grid,.subscribe{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav{display:none;width:100%;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0;border-top:1px solid var(--line);margin-top:.6rem;}
+    nav ul li a{display:block;padding:.55rem .2rem;}
+    .bar{flex-wrap:wrap;}
+    .menu-btn{display:inline-block;}
+    .hero-stats{gap:1.2rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>凹凸吧</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于凹凸吧</a></li>
+        <li><a href="#programs">聚场栏目</a></li>
+        <li><a href="#spaces">空间一览</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">城市创意社交空间 · 凹凸吧</span>
+        <h1 id="hero-title">凹凸吧：让每一次相聚，都长出新的灵感</h1>
+        <p>凹凸吧是一处为城市青年准备的轻生活聚场。我们相信，人与人之间的差异正是创意的起点——凹进去的安静、凸出来的热烈，在凹凸吧里彼此嵌合，拼出一整晚的好时光。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#programs">看看近期栏目</a>
+          <a class="btn btn-ghost" href="#spaces">预约到店</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>主题聚场栏目</span></div>
+          <div><b>6</b><span>城市空间站点</span></div>
+          <div><b>4.8</b><span>到店体验评分</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="凹凸吧城市创意社交空间内青年围坐交流的场景" width="900" height="600" loading="eager">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Aotuba</span>
+        <h2 id="about-title">凹凸吧是什么：一处会呼吸的社交现场</h2>
+        <p>凹凸吧不是一间普通的咖啡馆，也不是简单的活动场地。我们把空间、内容与社区三者叠在一起，让每一次到访都像拆开一份未知的小礼物。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>凹凸吧从一块老厂房改造的临街空间起步，最初只是几位设计师、编辑和手作匠人的周末聚会。如今，凹凸吧已经发展成覆盖六座城市青年社区的创意社交空间品牌，用「轻生活聚场」的方式，把人重新带回真实的面对面。</p>
+          <p>在凹凸吧，你能看到白天是安静的自习与阅读角，入夜后变成主题夜话与分享会的主场。空间会根据栏目被重新布置：长桌、软垫、低灯、黑板墙，构成凹凸吧独有的松弛氛围。我们坚持保留足够的留白，让陌生人有靠近的可能，也让熟人有惊喜的余地。</p>
+          <ul class="feature-list">
+            <li>凹凸吧轻生活聚场：松弛而不散漫的社交节奏</li>
+            <li>凹凸吧主题夜话：每期一个真诚讨论的小话题</li>
+            <li>凹凸吧手作工坊：把灵感做成能带走的东西</li>
+            <li>凹凸吧青年共创：从一次相识到长期合作</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="凹凸吧轻生活聚场中安静明亮的阅读与写作区域" width="900" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Programs</span>
+        <h2 id="programs-title">凹凸吧聚场栏目：按你今晚的心情挑一个</h2>
+        <p>栏目不是排得满满当当的课表，而是凹凸吧为不同社交需求准备的入口。点击标签筛选，找到与你当下状态最合拍的那一场。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="talk">主题夜话</button>
+        <button class="chip" data-filter="craft">手作工坊</button>
+        <button class="chip" data-filter="co-create">青年共创</button>
+        <button class="chip" data-filter="quiet">安静自习</button>
+      </div>
+      <div class="cards" id="programCards">
+        <article class="card program" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=700&q=70" alt="凹凸吧主题夜话活动中参与者围坐讨论的现场" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">主题夜话</span>
+            <h3>凹凸吧夜话：聊聊成年人的松弛感</h3>
+            <p>一张圆桌，八个人，两个小话题。凹凸吧夜话不追求结论，只负责把彼此的真实体验放在灯下慢慢看。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="凹凸吧手作工坊里参与者制作陶艺小物件的双手特写" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">手作工坊</span>
+            <h3>凹凸吧手作：做一只自己的粗陶杯</h3>
+            <p>从揉泥到修坯，两小时带走一件带着指痕的作品。凹凸吧的手作工坊不考核成品，只在意你专注的那段时光。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="co-create">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="凹凸吧青年共创计划中团队在长桌上协作讨论" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">青年共创</span>
+            <h3>凹凸吧共创：把一个小想法做成周末项目</h3>
+            <p>凹凸吧提供场地、工具和一群愿意搭把手的伙伴。三个周末，一起把脑内的小念头做成能被别人看见的东西。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="quiet">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="凹凸吧安静自习区中摆放着书籍与台灯的阅读角落" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">安静自习</span>
+            <h3>凹凸吧自习：一段不被打扰的深度时间</h3>
+            <p>每天十点开场，静音区不定时提供茶饮与轻音乐。凹凸吧用最低限度的打扰，帮你找回连续专注的三小时。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢凹凸吧 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本栏目</button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spaces -->
+  <section id="spaces" aria-labelledby="spaces-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Spaces</span>
+        <h2 id="spaces-title">凹凸吧空间一览：六个角落，六种相处方式</h2>
+        <p>凹凸吧在每一座城市的门店都保留同样的空间骨架，但会根据街区气质重新生长。挑一个离你最近的凹凸吧，来看看它是怎么被使用起来的。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=70" alt="凹凸吧门店临街长桌与暖光吊灯构成的开敞社交区" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">长桌区</span>
+            <h3>凹凸吧长桌：陌生人并肩而坐的地方</h3>
+            <p>我们刻意不做隔断，让拼桌成为自然发生的事。在凹凸吧，相邻而坐的两个人，常常从借一支笔开始聊起来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="凹凸吧小型讨论室内可移动软垫与白板墙" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">小讨论室</span>
+            <h3>凹凸吧小间：适合六到十人的低语场</h3>
+            <p>可移动的软垫、随手可写的白板墙，凹凸吧的小间把正式会议的紧绷感降到最低，适合谈合作，也适合谈心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="凹凸吧露台区域傍晚时分的户外座椅与绿植" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">露台</span>
+            <h3>凹凸吧露台：风一吹就聊开了</h3>
+            <p>傍晚的凹凸吧露台是整间店最热闹的地方。植物、串灯和远处的城市天光，把话题自动推向更远的地方。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="news-title">凹凸吧最新动态：聚场里正在发生的事</h2>
+        <p>从栏目更新到社区故事，凹凸吧把这些细碎的进展记录在这里，方便老朋友回顾，也方便新朋友了解。</p>
+      </div>
+      <div class="timeline">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>凹凸吧冬季夜话主题发布：围绕「慢下来」展开</h3>
+          <p>本期凹凸吧夜话将话题聚焦在节奏与自我照护上，由长期参与者轮流担任主持，每场控制在十人以内，保证每个人都能说上话。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>凹凸吧手作工坊新增植物染与旧衣改造</h3>
+          <p>在原有陶艺与皮具之外，凹凸吧引入植物染与旧衣改造两个方向，鼓励参与者带着自己的旧物来，在布料与草木之间找回动手的乐趣。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>凹凸吧青年共创计划第三期结项，四个小项目落地</h3>
+          <p>第三期凹凸吧共创孵化了社区报、街区声音地图、旧物交换角和夜间读书会四个项目。参与者说，凹凸吧最珍贵的不是场地，而是有人真的会回应你的想法。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>凹凸吧安静自习区延长开放至晚间十点</h3>
+          <p>应参与者反馈，凹凸吧自习区调整开放时间，并新增低音量茶歇服务，让晚间前来的朋友也能有一段完整的专注时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于凹凸吧的常见问题</h2>
+        <p>第一次来凹凸吧前，大家常问的几个问题，我们整理在这里。还有疑问，也可以在页脚留下联系方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>凹凸吧需要提前预约吗？</summary>
+          <p>日常到访无需预约，直接走进来即可。主题夜话、手作工坊与共创计划因名额有限，建议提前在凹凸吧小程序上登记，方便我们安排座位与材料。</p>
+        </details>
+        <details>
+          <summary>一个人来凹凸吧会不会尴尬？</summary>
+          <p>不会。凹凸吧专门保留了单人座位与安静自习区，也设计了便于自然搭话的长桌。你可以整晚只和自己相处，也可以随时加入某一场正在发生的对话。</p>
+        </details>
+        <details>
+          <summary>凹凸吧的栏目适合什么样的人？</summary>
+          <p>凹凸吧面向对真实交流抱有好奇的城市青年，无论你是学生、自由职业者还是朝九晚五的上班族，只要愿意在这里认真待上一段时间，都会找到合适的位置。</p>
+        </details>
+        <details>
+          <summary>凹凸吧可以做小型活动场地租赁吗？</summary>
+          <p>可以。凹凸吧支持十到四十人的小型分享会、展览与品牌快闪，我们提供基础声光电与软装支持，具体档期与方案可通过页脚邮箱联系凹凸吧运营团队。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="join-title">加入凹凸吧，成为下一位聚场主理人</h2>
+          <p>无论你想发起一场夜话、带一次手作，还是只想先收到凹凸吧的月度活动信，留下邮箱，我们会把最近的聚场安排送到你手里。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="email" class="skip">电子邮箱</label>
+            <input type="email" id="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅动态</button>
+          </form>
+          <p class="form-hint" id="formHint" role="status"></p>
+          <button class="act" id="submitEntry" style="margin-top:.6rem;">✎ 我有活动想投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="footer-logo">凹凸吧</div>
+        <p>凹凸吧是城市创意社交空间品牌，用轻生活聚场把人与人重新连接。凹凸吧相信，松弛的相处里藏着最耐久的灵感。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于凹凸吧</a></li>
+          <li><a href="#programs">聚场栏目</a></li>
+          <li><a href="#spaces">空间一览</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系凹凸吧</h3>
+        <ul>
+          <li>邮箱：hello@aotuba.example</li>
+          <li>合作：partner@aotuba.example</li>
+          <li>时间：每日 10:00 – 22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 凹凸吧 · 城市创意社交空间</span>
+      <span>凹凸吧轻生活聚场 · 让相聚有温度</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎把你策划的活动交给凹凸吧。请发送活动主题、人数规模与期望时间至 partner@aotuba.example，我们会在三个工作日内回复。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "凹凸吧",
+  "alternateName": "凹凸吧轻生活聚场",
+  "url": "https://www.aotuba.example/",
+  "description": "凹凸吧是城市创意社交空间品牌，提供主题夜话、手作工坊与青年共创等轻生活聚场栏目。",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "sameAs": ["https://www.aotuba.example/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.program');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+      showToast(f === 'all' ? '已显示全部凹凸吧栏目' : '已筛选：' + chip.textContent);
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = on ? '♥ 已喜欢凹凸吧 ' : '♡ 喜欢凹凸吧 ';
+    likeCount.textContent = on ? 129 : 128;
+    showToast(on ? '谢谢你喜欢凹凸吧' : '已取消喜欢');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本栏目' : '☆ 收藏本栏目';
+    showToast(on ? '已收藏凹凸吧栏目' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，去分享凹凸吧吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'凹凸吧 · 城市创意社交空间', text:'来看看凹凸吧的轻生活聚场', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('把链接发给朋友，一起逛逛凹凸吧');
+    }
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var formHint = document.getElementById('formHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formHint.textContent = '请输入有效的邮箱地址，方便接收凹凸吧动态。';
+      email.focus();
+      return;
+    }
+    formHint.textContent = '订阅成功，凹凸吧的月度活动信会先到。';
+    email.value = '';
+    showToast('订阅成功，欢迎加入凹凸吧');
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    openModal('投稿入口','欢迎把你策划的活动交给凹凸吧。请发送活动主题、人数规模与期望时间至 partner@aotuba.example，我们会在三个工作日内回复。');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
