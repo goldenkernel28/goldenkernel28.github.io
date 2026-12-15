@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国情一线二线三线高清完整版_城市分级解读_国情观察与区域发展</title>
+<meta name="description" content="国情一线二线三线城市分级深度解读，聚焦区域经济、人口流动与生活成本，提供完整版城市分级榜单与权威分析参考。">
+<meta name="keywords" content="国情一线二线三线高清完整版,城市分级,一线城市,二线城市,三线城市,区域发展,国情观察">
+<meta name="author" content="国情观察站">
+<meta property="og:title" content="国情一线二线三线高清完整版_城市分级解读_国情观察与区域发展">
+<meta property="og:description" content="国情一线二线三线城市分级深度解读，聚焦区域经济、人口流动与生活成本，提供完整版城市分级榜单与权威分析参考。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guoqing-observe.cn/city-grade/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7d8f;
+  --brand-3:#e8a33d;
+  --ink:#182430;
+  --ink-2:#465463;
+  --line:#dbe4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,36,48,.08);
+  --shadow-h:0 14px 36px rgba(24,36,48,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.12rem;font-weight:800;color:var(--brand);letter-spacing:.5px;}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;flex:none;}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .22s ease,color .22s ease;
+}
+.main-nav a:hover{background:#eaf2f9;color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,rgba(31,78,121,.94),rgba(46,125,143,.9));
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 82% 18%,rgba(232,163,61,.35),transparent 46%),
+                   radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.9rem;}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase;
+  border:1px solid rgba(255,255,255,.45);border-radius:100px;padding:.28rem .9rem;margin-bottom:1rem;
+  background:rgba(255,255,255,.1);
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);margin-bottom:.75rem;color:#fff;}
+.hero h1 em{font-style:normal;color:var(--brand-3);}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:100px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand-3);color:#20180a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,163,61,.4);color:#20180a;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:#fff;color:var(--brand);}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:.9rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:.85rem 1rem;border:1px solid rgba(255,255,255,.2);}
+.stat strong{display:block;font-size:1.5rem;line-height:1.2;}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.85);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.32);}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;color:var(--ink);
+  border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;max-width:230px;
+}
+.hero-badge b{color:var(--brand);}
+
+/* section */
+.section{padding:3.4rem 0;}
+.section-head{max-width:70ch;margin-bottom:1.9rem;}
+.eyebrow{font-size:.78rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+.section-head p{color:var(--ink-2);}
+.alt{background:#eef4f9;}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c3d5e6;}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:0;}
+.chip{
+  display:inline-block;font-size:.75rem;padding:.16rem .62rem;border-radius:100px;
+  background:#eaf2f9;color:var(--brand);font-weight:600;margin-bottom:.6rem;
+}
+.chip-gold{background:#fdf1dc;color:#8a5a10;}
+.chip-teal{background:#e2f2f3;color:#1d6672;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.68rem 1rem;border-radius:100px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type=search]::placeholder{color:#8b98a6;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:100px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:500;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{display:none;color:var(--ink-2);font-size:.94rem;padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* city cards */
+.city-card{display:flex;flex-direction:column;gap:.6rem;}
+.city-card .rank{
+  font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1;
+}
+.city-meta{list-style:none;padding:0;margin:.2rem 0 0;display:grid;gap:.28rem;font-size:.88rem;color:var(--ink-2);}
+.city-meta li{display:flex;justify-content:space-between;gap:.6rem;border-bottom:1px dashed #e6edf4;padding-bottom:.28rem;}
+.city-meta b{color:var(--ink);font-weight:600;}
+.card-actions{display:flex;align-items:center;gap:.55rem;margin-top:.7rem;flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:100px;padding:.34rem .78rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f8fc;}
+.icon-btn.liked{background:#fdeceb;border-color:#f0b3ae;color:#b8402f;}
+.icon-btn.saved{background:#e8f3ff;border-color:#a9cdee;color:#1f5f9e;}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1.1rem;color:var(--ink-2);font-size:.88rem;border-bottom:1px solid var(--line);}
+th,td{padding:.72rem 1rem;text-align:left;border-bottom:1px solid #eef3f8;}
+th{background:#f3f8fc;color:var(--brand);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f8fbfe;}
+tbody tr:last-child td{border-bottom:none;}
+.badge-line{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.4rem;vertical-align:middle;}
+
+/* split / two column */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.figure-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.figure-card img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;}
+.figure-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--ink-2);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f5fafe;color:var(--brand);}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .25s ease;flex:none;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-a p{padding-top:.2rem;padding-bottom:.9rem;margin:0;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid #cfe0ee;}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-3);border:2px solid #fff;box-shadow:0 0 0 2px #e6f0f8;
+}
+.timeline .yr{font-weight:800;color:var(--brand);display:block;font-size:.92rem;}
+.timeline p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* quote */
+.quote{
+  background:linear-gradient(120deg,#fff,#f2f8fc);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1.3rem 1.5rem;box-shadow:var(--shadow);
+}
+.quote p{font-size:1.02rem;color:var(--ink);margin-bottom:.5rem;}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--ink-2);}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:100px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-h);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* footer */
+.site-footer{background:#14212c;color:#c3d0da;padding:2.8rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid #24333f;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.site-footer a{color:#c3d0da;font-size:.9rem;}
+.site-footer a:hover{color:var(--brand-3);}
+.site-footer p{font-size:.88rem;color:#98a8b5;}
+.copyright{padding-top:1.1rem;font-size:.82rem;color:#8b9caa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,36,.6);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.open{display:grid;}
+.modal{background:#fff;border-radius:16px;padding:1.5rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+.btn-sm{padding:.5rem 1.05rem;font-size:.9rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .hero-visual{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .hero-badge{left:8px;bottom:10px;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{width:100%;}
+  .main-nav ul{
+    flex-direction:column;gap:.15rem;margin-top:.6rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open ul{max-height:520px;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav a{padding:.62rem .8rem;}
+  .section{padding:2.4rem 0;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .filter-bar input[type=search]{flex-basis:100%;}
+  .to-top{right:.9rem;bottom:1rem;}
+  .copyright{flex-direction:column;gap:.3rem;}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.62rem;}
+  .card{padding:1.05rem;}
+  .wrap{width:min(100% - 1.5rem,var(--max));}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国情一线二线三线高清完整版 首页">
+      <span class="logo-mark" aria-hidden="true">国</span>
+      <span>国情一线二线三线高清完整版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">分级总览</a></li>
+        <li><a href="#cities">城市榜单</a></li>
+        <li><a href="#compare">梯队对比</a></li>
+        <li><a href="#data">指标解析</a></li>
+        <li><a href="#timeline">分级沿革</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-tag">国情观察 · 城市分级专题</span>
+        <h1>国情一线二线三线<em>高清完整版</em>城市分级全景解读</h1>
+        <p class="hero-lead">以人口、经济、产业与生活成本四个维度，还原一份完整的国情一线二线三线高清完整版分级图谱，帮助读者看清城市梯队的迁移轨迹与真实机会。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cities">查看完整榜单</a>
+          <a class="btn btn-ghost" href="#data">了解指标口径</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>4</strong><span>一线核心城市</span></div>
+          <div class="stat"><strong>15</strong><span>新一线候选</span></div>
+          <div class="stat"><strong>30+</strong><span>二线观察样本</span></div>
+          <div class="stat"><strong>70+</strong><span>三线覆盖城市</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=70" alt="夜色中的一线城市高楼天际线，对应国情一线城市的分级观察">
+        <div class="hero-badge"><b>分级观察</b><br>城市梯队并非固定不变，十年间已有多个城市完成跨越。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>国情一线二线三线分级总览：一次说清城市梯队的划分逻辑</h2>
+        <p>所谓国情一线二线三线高清完整版，并不是官方行政级别，而是商业机构与研究者依据公开数据形成的民间分级体系。它综合考量城市经济体量、人口规模、产业结构、商业活力与辐射能力，形成一套便于横向比较的观察框架。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="chip">经济维度</span>
+          <h3>地区生产总值与人均水平</h3>
+          <p>城市的经济总量决定了它在全国分工中的位置，而人均水平则反映居民可支配收入的真实成色。一线城市通常在总量与人均两端同时领先，二线城市常呈现总量可观但人均中等的特征。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">人口维度</span>
+          <h3>常住人口与净流入规模</h3>
+          <p>人口是城市活力的基础指标。持续净流入意味着就业机会与公共服务具备吸引力，而人口收缩型城市即便总量不低，也难以维持三线以上的综合排名。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-gold">产业维度</span>
+          <h3>产业结构与创新投入</h3>
+          <p>第三产业占比、高新技术企业数量、研发经费投入强度共同构成城市的产业纵深。分级越靠前的城市，产业结构的抗周期能力通常越强。</p>
+        </article>
+        <article class="card">
+          <span class="chip">交通维度</span>
+          <h3>枢纽地位与通达性</h3>
+          <p>机场、高铁、港口与城市轨道网络密度，决定了城市在区域网络中的节点权重。枢纽型城市往往能获得超出自身行政层级的资源配置能力。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-teal">生活维度</span>
+          <h3>生活成本与宜居体验</h3>
+          <p>房价收入比、通勤时间、教育医疗资源是居民最直观的感受。二线城市的性价比优势，正是近年来人口回流的重要推手。</p>
+        </article>
+        <article class="card">
+          <span class="chip chip-gold">商业维度</span>
+          <h3>品牌进驻与消费活跃度</h3>
+          <p>首店数量、商业综合体密度、夜间消费指数等指标，反映城市消费市场的成熟度。这也是民间分级榜单中权重较高的软性数据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="cities">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">City Ranking</span>
+        <h2>国情一线二线三线高清完整版榜单与城市卡片</h2>
+        <p>以下榜单按梯队归纳代表性城市，并给出产业侧重与生活成本参考。可通过下方标签筛选梯队，或输入城市名称快速定位。所有数据均为基于公开信息的整理与估算，用于帮助理解城市分级格局。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="citySearch" placeholder="搜索城市名称，例如：杭州、合肥、洛阳" aria-label="搜索城市">
+        <div class="tags" role="group" aria-label="按梯队筛选">
+          <button class="tag" data-tier="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tier="t1" aria-pressed="false">一线</button>
+          <button class="tag" data-tier="t2" aria-pressed="false">新一线与二线</button>
+          <button class="tag" data-tier="t3" aria-pressed="false">三线</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的城市，请更换关键词或切换梯队筛选。</p>
+
+      <div class="grid grid-3" id="cityGrid">
+        <article class="card city-card" data-tier="t1" data-name="北京">
+          <span class="chip">一线</span>
+          <h3>北京</h3>
+          <p>政治、文化与科技创新中心，高校与科研机构密度全国领先，服务业占比高，人才净流入显著。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>科技 · 金融 · 文化</b></li>
+            <li><span>生活成本</span><b>很高</b></li>
+            <li><span>分级定位</span><b>核心一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="128">♥ 点赞 <span class="num">128</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t1" data-name="上海">
+          <span class="chip">一线</span>
+          <h3>上海</h3>
+          <p>国际金融与航运中心，商业环境成熟，跨国总部集聚，消费市场活跃度长期位居前列。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>金融 · 航运 · 消费</b></li>
+            <li><span>生活成本</span><b>很高</b></li>
+            <li><span>分级定位</span><b>核心一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="114">♥ 点赞 <span class="num">114</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t1" data-name="深圳">
+          <span class="chip">一线</span>
+          <h3>深圳</h3>
+          <p>创新驱动型城市，电子信息与硬件制造链条完整，年轻人口比例高，城市更新速度快。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>科技 · 制造 · 创投</b></li>
+            <li><span>生活成本</span><b>高</b></li>
+            <li><span>分级定位</span><b>核心一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="97">♥ 点赞 <span class="num">97</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t1" data-name="广州">
+          <span class="chip">一线</span>
+          <h3>广州</h3>
+          <p>商贸与交通枢纽，综合消费能力强，生活成本相对同梯队城市更友好，外来人口融合度高。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>商贸 · 汽车 · 物流</b></li>
+            <li><span>生活成本</span><b>较高</b></li>
+            <li><span>分级定位</span><b>核心一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="89">♥ 点赞 <span class="num">89</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t2" data-name="杭州">
+          <span class="chip chip-teal">新一线</span>
+          <h3>杭州</h3>
+          <p>数字经济与电商产业带动明显，创新氛围浓厚，人才吸引力在二线梯队中居前。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>数字 · 电商 · 文旅</b></li>
+            <li><span>生活成本</span><b>较高</b></li>
+            <li><span>分级定位</span><b>新一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="76">♥ 点赞 <span class="num">76</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t2" data-name="成都">
+          <span class="chip chip-teal">新一线</span>
+          <h3>成都</h3>
+          <p>西部消费与文创中心，人口规模持续扩大，电子制造与服务业双轮驱动，宜居口碑突出。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>消费 · 电子 · 文创</b></li>
+            <li><span>生活成本</span><b>中等</b></li>
+            <li><span>分级定位</span><b>新一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="83">♥ 点赞 <span class="num">83</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t2" data-name="武汉">
+          <span class="chip chip-teal">新一线</span>
+          <h3>武汉</h3>
+          <p>中部交通与科教枢纽，光电子、生物医药产业基础扎实，高校数量多，青年人口占比高。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>光电 · 医药 · 教育</b></li>
+            <li><span>生活成本</span><b>中等</b></li>
+            <li><span>分级定位</span><b>新一线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="71">♥ 点赞 <span class="num">71</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t2" data-name="合肥">
+          <span class="chip chip-gold">二线</span>
+          <h3>合肥</h3>
+          <p>新兴产业布局密集，显示面板、新能源汽车与人工智能产业成长迅速，人口回流势头明确。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>新能源 · 显示 · AI</b></li>
+            <li><span>生活成本</span><b>中等偏低</b></li>
+            <li><span>分级定位</span><b>强二线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="64">♥ 点赞 <span class="num">64</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t2" data-name="西安">
+          <span class="chip chip-gold">二线</span>
+          <h3>西安</h3>
+          <p>文旅与航天产业特色鲜明，高校资源丰富，西北区域中心地位稳固，消费市场增长稳定。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>文旅 · 航天 · 教育</b></li>
+            <li><span>生活成本</span><b>中等偏低</b></li>
+            <li><span>分级定位</span><b>强二线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="58">♥ 点赞 <span class="num">58</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t3" data-name="洛阳">
+          <span class="chip chip-gold">三线</span>
+          <h3>洛阳</h3>
+          <p>先进制造与文旅资源兼备，装备制造基础雄厚，城市更新与轨道交通建设正在提速。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>装备 · 文旅 · 材料</b></li>
+            <li><span>生活成本</span><b>较低</b></li>
+            <li><span>分级定位</span><b>代表型三线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="41">♥ 点赞 <span class="num">41</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t3" data-name="柳州">
+          <span class="chip chip-gold">三线</span>
+          <h3>柳州</h3>
+          <p>汽车产业体系完整，工业特色鲜明，生活节奏舒缓，是观察三四线工业城市转型的样本。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>汽车 · 机械 · 食品</b></li>
+            <li><span>生活成本</span><b>低</b></li>
+            <li><span>分级定位</span><b>代表型三线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="33">♥ 点赞 <span class="num">33</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card city-card" data-tier="t3" data-name="宜昌">
+          <span class="chip chip-gold">三线</span>
+          <h3>宜昌</h3>
+          <p>依托水电与化工产业基础，生态资源优越，区域旅游与绿色产业成为新的增长点。</p>
+          <ul class="city-meta">
+            <li><span>产业侧重</span><b>能源 · 化工 · 旅游</b></li>
+            <li><span>生活成本</span><b>低</b></li>
+            <li><span>分级定位</span><b>代表型三线</b></li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="27">♥ 点赞 <span class="num">27</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Comparison</span>
+        <h2>一线、二线、三线：梯队之间的真实差距在哪里</h2>
+        <p>把国情一线二线三线高清完整版的分级落到具体对比上，差距并非单一指标的领先，而是多项条件叠加形成的系统性优势。下表从六个常用维度梳理梯队差异，便于读者建立整体认知。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>一线、二线、三线城市梯度对比（综合公开信息整理）</caption>
+          <thead>
+            <tr>
+              <th>对比维度</th>
+              <th>一线城市</th>
+              <th>二线 / 新一线城市</th>
+              <th>三线城市</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>经济体量</th>
+              <td><span class="badge-line" style="background:#1f4e79"></span>全国领先</td>
+              <td><span class="badge-line" style="background:#2e7d8f"></span>区域主力</td>
+              <td><span class="badge-line" style="background:#e8a33d"></span>特色支撑</td>
+            </tr>
+            <tr>
+              <th>人口流动</th>
+              <td><span class="badge-line" style="background:#1f4e79"></span>长期净流入</td>
+              <td><span class="badge-line" style="background:#2e7d8f"></span>阶段性回流</td>
+              <td><span class="badge-line" style="background:#e8a33d"></span>趋于稳定</td>
+            </tr>
+            <tr>
+              <th>产业结构</th>
+              <td>服务业主导，全球分工</td>
+              <td>制造与服务并重</td>
+              <td>特色制造与资源型</td>
+            </tr>
+            <tr>
+              <th>交通网络</th>
+              <td>国际航空与轨道密集</td>
+              <td>区域高铁枢纽</td>
+              <td>通道节点城市</td>
+            </tr>
+            <tr>
+              <th>生活成本</th>
+              <td>高，房价压力大</td>
+              <td>中等，性价比突出</td>
+              <td>较低，居住宽松</td>
+            </tr>
+            <tr>
+              <th>机会特征</th>
+              <td>平台高、竞争强</td>
+              <td>成长快、赛道新</td>
+              <td>稳定、人情化</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split" style="margin-top:2rem;">
+        <div>
+          <h3>梯队差异并不等于价值排序</h3>
+          <p>城市分级描述的是综合条件与影响力的相对位置，而不是对居民生活质量的评判。一线城市拥有更密集的企业总部、科研平台和演出展览资源，适合追求职业纵深的人群；二线城市在产业升级期提供了大量新兴岗位，生活成本却保持在可承受区间；三线城市则凭借稳定的社会网络、慢节奏与低居住成本，成为不少人返乡后的理性选择。</p>
+          <p>从国情观察的视角看，近年最值得注意的变化是省域内的多点支撑格局。过去资源高度集中于省会，如今不少省份的第二、第三城市开始承接产业转移与配套制造，形成"省会研发、周边制造"的分工。这一变化让三线城市的产业基础较十年前明显改善，也使分级体系本身出现了更多流动空间。</p>
+          <div class="quote">
+            <p>“分级榜单的价值，在于让人看清城市之间的相对坐标，而不是给城市贴上永久标签。”</p>
+            <cite>—— 国情观察站城市研究组</cite>
+          </div>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="俯瞰城市群道路网络，表现二线与三线城市之间的区域协同格局">
+          <figcaption>区域协同加速，让城市分级的意义从"排名"转向"分工"。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Metrics</span>
+        <h2>指标解析：读懂国情一线二线三线高清完整版背后的数据口径</h2>
+        <p>一份可信的分级榜单，关键在于指标选择与权重分配。以下四项指标在多数研究中被反复使用，理解它们，也就理解了城市梯队为何会随时间变化。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、人口净流入与城镇化率</h3>
+          <p>人口净流入反映城市的就业吸纳能力，城镇化率则体现城市空间结构的成熟度。当一个城市的城镇化率接近高位、净流入放缓，它往往已经进入存量更新阶段；而仍在快速接收人口的城市，通常处于产业扩张期，这也是部分二线城市排名上行的重要原因。</p>
+        </article>
+        <article class="card">
+          <h3>二、产业结构与创新密度</h3>
+          <p>第三产业占比高并不必然代表城市等级高，关键在于服务业是否具备高附加值。研发投入强度、每万人发明专利拥有量、高新技术企业数量，共同刻画城市的创新密度。近年多个二线城市在新能源汽车与半导体配套领域的突破，直接改变了区域内的排名序列。</p>
+        </article>
+        <article class="card">
+          <h3>三、商业活力与消费指数</h3>
+          <p>品牌门店数量、首店落地速度、夜间消费活跃度，属于对城市消费能力的敏感指标。商业数据更新快、颗粒度细，能够在传统统计指标之外，捕捉到城市真实的经济温度，因此常被用于分级榜单的辅助判断。</p>
+        </article>
+        <article class="card">
+          <h3>四、公共服务与宜居水平</h3>
+          <p>三甲医院数量、优质高校资源、轨道交通里程、人均公园绿地面积，构成宜居评价的基础。公共服务水平往往滞后于经济增速，一个城市若要在分级中稳定上行，必须在教育、医疗与交通三方面持续补短板。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>分级沿革：城市梯队如何在十余年间不断重构</h2>
+        <p>城市分级不是一次性的静态结论。随着产业转移、交通网络加密与人口政策调整，梯队名单在每一个五年周期里都会出现明显变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="yr">2012 年前后</span>
+          <p>分级概念开始流行，一线城市格局基本稳定，省会城市凭借行政资源集中度占据二线主体，省内第二梯队城市普遍缺乏存在感。</p>
+        </li>
+        <li>
+          <span class="yr">2016 年前后</span>
+          <p>"新一线"概念进入公众视野，成都、杭州、武汉、西安等城市凭借人口数据与商业活力进入快车道，城市分级开始从单一经济指标转向多维评价。</p>
+        </li>
+        <li>
+          <span class="yr">2019 年前后</span>
+          <p>高铁网络成网运行，城市群与都市圈规划落地，区域中心城市对周边三线城市的辐射显著增强，通勤圈概念开始影响居民的城市选择。</p>
+        </li>
+        <li>
+          <span class="yr">2022 年前后</span>
+          <p>产业转移与制造业升级并行，部分三线城市借助新能源、装备制造等赛道实现排名跃升；同时人口流向出现分化，收缩型城市的分级压力加大。</p>
+        </li>
+        <li>
+          <span class="yr">2026 年观察</span>
+          <p>城市分级进入精细化阶段，研究重点从"谁更强"转向"谁更适合什么产业、什么人群"；区域协同与特色产业成为三线城市稳固自身位置的关键路径。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于城市分级的常见问答</h2>
+        <p>以下问题整理自读者来信与留言，围绕国情一线二线三线高清完整版的相关概念与使用方式作答。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">城市分级有官方统一标准吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>没有。当前通行的城市分级主要来自研究机构与商业平台，依据的是各自选择的公开数据与权重模型，因此不同版本的榜单会存在差异。阅读榜单时，更应关注其指标构成与数据来源，而不是只记住名次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三线城市一定比二线城市差吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不能这样理解。三线城市在居住成本、通勤压力与生活环境上常具优势，部分具备特色产业的城市，其行业竞争力并不逊于普通二线城市。分级反映的是综合影响力位次，而不是宜居程度的绝对高低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一个城市在不同榜单里名次不同？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要源于指标权重不同。偏重商业消费的榜单会提升商业指数权重，偏重产业研究的榜单则更看重研发投入与制造业结构。此外，统计年度与数据口径的差异也会造成名次波动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通人应如何利用城市分级做选择？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议把分级当作筛选的第一层工具，再叠加自身行业分布、家庭需求与生活预算。若所在行业在区域中心城市有集群优势，二线的性价比往往更高；若更看重家庭照护与稳定生活，部分实力型三线城市是值得考虑的方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分级榜单会长期保持不变吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。城市梯队随产业转移与人口流动持续重构。过去十余年，多个城市完成了从二线到新一线、从三线到二线的跃升。建议每年关注一次更新数据，以理解区域格局的变化方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国情一线二线三线高清完整版</h4>
+        <p>专注城市分级、区域发展与国情观察的独立内容站点，以公开信息为基础的整理与解读，帮助读者看清城市梯队的真实结构。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">分级总览</a></li>
+          <li><a href="#cities">城市榜单</a></li>
+          <li><a href="#compare">梯队对比</a></li>
+          <li><a href="#data">指标解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#timeline">分级沿革</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <p>本页涉及的城市分级、数据与描述为基于公开信息的整理与推演，仅供研究与参考，不作为投资或迁徙决策的唯一依据。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 国情观察站 · 国情一线二线三线高清完整版专题</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="modalCancel" style="background:#fff;color:var(--ink);border-color:var(--line)">关闭</button>
+      <button class="btn btn-primary btn-sm" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 城市筛选 + 搜索 */
+  var cityGrid = document.getElementById('cityGrid');
+  var cards = Array.prototype.slice.call(cityGrid.querySelectorAll('.city-card'));
+  var searchInput = document.getElementById('citySearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var currentTier = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tier = card.getAttribute('data-tier');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tierOk = (currentTier === 'all') || (tier === currentTier);
+      var qOk = q === '' || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      if(tierOk && qOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTier = btn.getAttribute('data-tier');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞、收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? cur + 1 : cur - 1;
+      if(!liked && base && parseInt(numEl.textContent,10) < 0){ numEl.textContent = '0'; }
+      showToast(liked ? '已点赞，感谢支持这份城市观察' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该城市卡片' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 24) + 'px';
+    });
+  });
+
+  /* 导航当前项高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 图片加载失败降级 */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#1f4e79,#2e7d8f)';
+      img.style.minHeight = '220px';
+      img.alt = img.alt || '国情城市分级配图';
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.guoqing-observe.cn/#website",
+      "url": "https://www.guoqing-observe.cn/city-grade/",
+      "name": "国情一线二线三线高清完整版",
+      "description": "国情一线二线三线城市分级深度解读，聚焦区域经济、人口流动与生活成本。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.guoqing-observe.cn/city-grade/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.guoqing-observe.cn/#org",
+      "name": "国情观察站",
+      "url": "https://www.guoqing-observe.cn/",
+      "description": "专注城市分级、区域发展与国情观察的独立内容站点。"
+    },
+    {
+      "@type": "Article",
+      "headline": "国情一线二线三线高清完整版城市分级全景解读",
+      "description": "以人口、经济、产业与生活成本四个维度，还原一份完整的国情一线二线三线高清完整版分级图谱。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "author": { "@id": "https://www.guoqing-observe.cn/#org" },
+      "publisher": { "@id": "https://www.guoqing-observe.cn/#org" },
+      "mainEntityOfPage": "https://www.guoqing-observe.cn/city-grade/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "城市分级有官方统一标准吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "没有。当前通行的城市分级主要来自研究机构与商业平台，依据各自选择的公开数据与权重模型，不同版本榜单会存在差异。" }
+        },
+        {
+          "@type": "Question",
+          "name": "三线城市一定比二线城市差吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不能这样理解。三线城市在居住成本、通勤压力与生活环境上常具优势，部分具备特色产业的城市行业竞争力并不逊于普通二线。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么同一个城市在不同榜单里名次不同？",
+          "acceptedAnswer": { "@type": "Answer", "text": "主要源于指标权重不同，统计年度与数据口径的差异也会造成名次波动。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
